@@ -1,0 +1,14 @@
+/home/kratos/c#/dotnet-learning/TestProject/obj/Debug/net10.0/dotnet-learning.GeneratedMSBuildEditorConfig.editorconfig
+/home/kratos/c#/dotnet-learning/TestProject/obj/Debug/net10.0/dotnet-learning.AssemblyInfoInputs.cache
+/home/kratos/c#/dotnet-learning/TestProject/obj/Debug/net10.0/dotnet-learning.AssemblyInfo.cs
+/home/kratos/c#/dotnet-learning/TestProject/obj/Debug/net10.0/dotnet-learning.csproj.CoreCompileInputs.cache
+/home/kratos/c#/dotnet-learning/TestProject/bin/Debug/net10.0/dotnet-learning
+/home/kratos/c#/dotnet-learning/TestProject/bin/Debug/net10.0/dotnet-learning.deps.json
+/home/kratos/c#/dotnet-learning/TestProject/bin/Debug/net10.0/dotnet-learning.runtimeconfig.json
+/home/kratos/c#/dotnet-learning/TestProject/bin/Debug/net10.0/dotnet-learning.dll
+/home/kratos/c#/dotnet-learning/TestProject/bin/Debug/net10.0/dotnet-learning.pdb
+/home/kratos/c#/dotnet-learning/TestProject/obj/Debug/net10.0/dotnet-learning.dll
+/home/kratos/c#/dotnet-learning/TestProject/obj/Debug/net10.0/refint/dotnet-learning.dll
+/home/kratos/c#/dotnet-learning/TestProject/obj/Debug/net10.0/dotnet-learning.pdb
+/home/kratos/c#/dotnet-learning/TestProject/obj/Debug/net10.0/dotnet-learning.genruntimeconfig.cache
+/home/kratos/c#/dotnet-learning/TestProject/obj/Debug/net10.0/ref/dotnet-learning.dll
