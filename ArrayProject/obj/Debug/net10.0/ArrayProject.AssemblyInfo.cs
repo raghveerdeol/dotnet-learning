@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ArrayProject")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f3287bf779b8ba555c0e3f4209c4ef1e1d5151a1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+73873f5d81fa26219ac2cfc7f3b885a3505cfaa4")]
 [assembly: System.Reflection.AssemblyProductAttribute("ArrayProject")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ArrayProject")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

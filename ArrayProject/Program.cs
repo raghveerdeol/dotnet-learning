@@ -55,3 +55,17 @@ for (int i = 0; i < pangramArray.Length; i++)
     pangramArray[i] = string.Join("", pangramChars);
 }
 Console.WriteLine(String.Join(" ", pangramArray));
+
+string orderStream = "B123,C234,A345,C15,B177,G3003,C235,B179";
+// archiviare gli ID di ordine in una matrice.
+string[] orderArray = orderStream.Split(",");
+// Aggiungere codice per restituire ogni "Order ID" in ordine, e contrassegnare con "- Errore" gli ordini che non hanno esattamente quattro caratteri di lunghezza.
+Array.Sort(orderArray);
+for (int i = 0; i < orderArray.Length; i++)
+{
+    if (orderArray[i].Length != 4)
+    {
+        orderArray[i] += " -Error";
+    }
+    Console.WriteLine(orderArray[i]);
+}
