@@ -1,0 +1,15 @@
+/home/kratos/c#/dotnet-learning/ArrayProject/obj/Debug/net10.0/ArrayProject.GeneratedMSBuildEditorConfig.editorconfig
+/home/kratos/c#/dotnet-learning/ArrayProject/obj/Debug/net10.0/ArrayProject.AssemblyInfoInputs.cache
+/home/kratos/c#/dotnet-learning/ArrayProject/obj/Debug/net10.0/ArrayProject.AssemblyInfo.cs
+/home/kratos/c#/dotnet-learning/ArrayProject/obj/Debug/net10.0/ArrayProject.csproj.CoreCompileInputs.cache
+/home/kratos/c#/dotnet-learning/ArrayProject/obj/Debug/net10.0/ArrayProject.sourcelink.json
+/home/kratos/c#/dotnet-learning/ArrayProject/bin/Debug/net10.0/ArrayProject
+/home/kratos/c#/dotnet-learning/ArrayProject/bin/Debug/net10.0/ArrayProject.deps.json
+/home/kratos/c#/dotnet-learning/ArrayProject/bin/Debug/net10.0/ArrayProject.runtimeconfig.json
+/home/kratos/c#/dotnet-learning/ArrayProject/bin/Debug/net10.0/ArrayProject.dll
+/home/kratos/c#/dotnet-learning/ArrayProject/bin/Debug/net10.0/ArrayProject.pdb
+/home/kratos/c#/dotnet-learning/ArrayProject/obj/Debug/net10.0/ArrayProject.dll
+/home/kratos/c#/dotnet-learning/ArrayProject/obj/Debug/net10.0/refint/ArrayProject.dll
+/home/kratos/c#/dotnet-learning/ArrayProject/obj/Debug/net10.0/ArrayProject.pdb
+/home/kratos/c#/dotnet-learning/ArrayProject/obj/Debug/net10.0/ArrayProject.genruntimeconfig.cache
+/home/kratos/c#/dotnet-learning/ArrayProject/obj/Debug/net10.0/ref/ArrayProject.dll
