@@ -1,0 +1,15 @@
+/home/kratos/c#/dotnet-learning/FormatProject/bin/Debug/net10.0/FormatProject
+/home/kratos/c#/dotnet-learning/FormatProject/bin/Debug/net10.0/FormatProject.deps.json
+/home/kratos/c#/dotnet-learning/FormatProject/bin/Debug/net10.0/FormatProject.runtimeconfig.json
+/home/kratos/c#/dotnet-learning/FormatProject/bin/Debug/net10.0/FormatProject.dll
+/home/kratos/c#/dotnet-learning/FormatProject/bin/Debug/net10.0/FormatProject.pdb
+/home/kratos/c#/dotnet-learning/FormatProject/obj/Debug/net10.0/FormatProject.GeneratedMSBuildEditorConfig.editorconfig
+/home/kratos/c#/dotnet-learning/FormatProject/obj/Debug/net10.0/FormatProject.AssemblyInfoInputs.cache
+/home/kratos/c#/dotnet-learning/FormatProject/obj/Debug/net10.0/FormatProject.AssemblyInfo.cs
+/home/kratos/c#/dotnet-learning/FormatProject/obj/Debug/net10.0/FormatProject.csproj.CoreCompileInputs.cache
+/home/kratos/c#/dotnet-learning/FormatProject/obj/Debug/net10.0/FormatProject.sourcelink.json
+/home/kratos/c#/dotnet-learning/FormatProject/obj/Debug/net10.0/FormatProject.dll
+/home/kratos/c#/dotnet-learning/FormatProject/obj/Debug/net10.0/refint/FormatProject.dll
+/home/kratos/c#/dotnet-learning/FormatProject/obj/Debug/net10.0/FormatProject.pdb
+/home/kratos/c#/dotnet-learning/FormatProject/obj/Debug/net10.0/FormatProject.genruntimeconfig.cache
+/home/kratos/c#/dotnet-learning/FormatProject/obj/Debug/net10.0/ref/FormatProject.dll
