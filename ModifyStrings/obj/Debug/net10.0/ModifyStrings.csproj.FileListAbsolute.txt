@@ -1,0 +1,15 @@
+/home/kratos/c#/dotnet-learning/ModifyStrings/obj/Debug/net10.0/ModifyStrings.GeneratedMSBuildEditorConfig.editorconfig
+/home/kratos/c#/dotnet-learning/ModifyStrings/obj/Debug/net10.0/ModifyStrings.AssemblyInfoInputs.cache
+/home/kratos/c#/dotnet-learning/ModifyStrings/obj/Debug/net10.0/ModifyStrings.AssemblyInfo.cs
+/home/kratos/c#/dotnet-learning/ModifyStrings/obj/Debug/net10.0/ModifyStrings.csproj.CoreCompileInputs.cache
+/home/kratos/c#/dotnet-learning/ModifyStrings/obj/Debug/net10.0/ModifyStrings.sourcelink.json
+/home/kratos/c#/dotnet-learning/ModifyStrings/bin/Debug/net10.0/ModifyStrings
+/home/kratos/c#/dotnet-learning/ModifyStrings/bin/Debug/net10.0/ModifyStrings.deps.json
+/home/kratos/c#/dotnet-learning/ModifyStrings/bin/Debug/net10.0/ModifyStrings.runtimeconfig.json
+/home/kratos/c#/dotnet-learning/ModifyStrings/bin/Debug/net10.0/ModifyStrings.dll
+/home/kratos/c#/dotnet-learning/ModifyStrings/bin/Debug/net10.0/ModifyStrings.pdb
+/home/kratos/c#/dotnet-learning/ModifyStrings/obj/Debug/net10.0/ModifyStrings.dll
+/home/kratos/c#/dotnet-learning/ModifyStrings/obj/Debug/net10.0/refint/ModifyStrings.dll
+/home/kratos/c#/dotnet-learning/ModifyStrings/obj/Debug/net10.0/ModifyStrings.pdb
+/home/kratos/c#/dotnet-learning/ModifyStrings/obj/Debug/net10.0/ModifyStrings.genruntimeconfig.cache
+/home/kratos/c#/dotnet-learning/ModifyStrings/obj/Debug/net10.0/ref/ModifyStrings.dll
