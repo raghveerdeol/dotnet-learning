@@ -127,11 +127,49 @@ do
             break;
 
         case "2":
-            // Display all dogs with a specified characteristic
-            Console.WriteLine("\nUNDER CONSTRUCTION - please check back next month to see progress.");
+            // The tasks that you complete during this exercise are:
+
+            // Gather user input for the pet characteristic search term
+            // Loop through the animals array and identify "dogs"
+            // Search each dog's pet description for a term match
+            // Display the dogs that have a term match
+
+
+            string dogCharacteristic = "";
+            bool noMatchDog = true;
+            do
+            {
+                Console.WriteLine($"\nEnter one desired dog characteristic to search for.");
+                readResult = Console.ReadLine();
+                if(readResult != null)
+                {
+                    dogCharacteristic = readResult.ToLower().Trim();
+                }
+
+            } while (dogCharacteristic == "");
+
+            for (int i = 0; i < maxPets; i++)
+            {
+                if (ourAnimals[i, 1].Contains("dog"))
+                {
+                    string dogDescription = ourAnimals[i, 4] + "\n" + ourAnimals[i, 5];
+                    if (dogDescription.Contains(dogCharacteristic))
+                    {
+                        noMatchDog = false;
+                        Console.WriteLine($"\nOur dog {ourAnimals[i, 3]} is a match!");
+                        Console.WriteLine(dogDescription);
+                    }
+                }
+
+            }
+            if (noMatchDog)
+            {
+                Console.WriteLine("None of our dogs are a match found for: " + dogCharacteristic);
+            }
+
             Console.WriteLine("Press the Enter key to continue.");
             readResult = Console.ReadLine();
-            break;
+            break; 
 
         default:
             break;
