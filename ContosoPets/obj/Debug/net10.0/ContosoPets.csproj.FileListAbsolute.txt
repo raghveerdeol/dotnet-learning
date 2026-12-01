@@ -1,0 +1,15 @@
+/home/kratos/c#/dotnet-learning/ContosoPets/bin/Debug/net10.0/ContosoPets
+/home/kratos/c#/dotnet-learning/ContosoPets/bin/Debug/net10.0/ContosoPets.deps.json
+/home/kratos/c#/dotnet-learning/ContosoPets/bin/Debug/net10.0/ContosoPets.runtimeconfig.json
+/home/kratos/c#/dotnet-learning/ContosoPets/bin/Debug/net10.0/ContosoPets.dll
+/home/kratos/c#/dotnet-learning/ContosoPets/bin/Debug/net10.0/ContosoPets.pdb
+/home/kratos/c#/dotnet-learning/ContosoPets/obj/Debug/net10.0/ContosoPets.GeneratedMSBuildEditorConfig.editorconfig
+/home/kratos/c#/dotnet-learning/ContosoPets/obj/Debug/net10.0/ContosoPets.AssemblyInfoInputs.cache
+/home/kratos/c#/dotnet-learning/ContosoPets/obj/Debug/net10.0/ContosoPets.AssemblyInfo.cs
+/home/kratos/c#/dotnet-learning/ContosoPets/obj/Debug/net10.0/ContosoPets.csproj.CoreCompileInputs.cache
+/home/kratos/c#/dotnet-learning/ContosoPets/obj/Debug/net10.0/ContosoPets.sourcelink.json
+/home/kratos/c#/dotnet-learning/ContosoPets/obj/Debug/net10.0/ContosoPets.dll
+/home/kratos/c#/dotnet-learning/ContosoPets/obj/Debug/net10.0/refint/ContosoPets.dll
+/home/kratos/c#/dotnet-learning/ContosoPets/obj/Debug/net10.0/ContosoPets.pdb
+/home/kratos/c#/dotnet-learning/ContosoPets/obj/Debug/net10.0/ContosoPets.genruntimeconfig.cache
+/home/kratos/c#/dotnet-learning/ContosoPets/obj/Debug/net10.0/ref/ContosoPets.dll
