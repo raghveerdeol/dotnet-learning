@@ -127,44 +127,82 @@ do
             break;
 
         case "2":
-            // The tasks that you complete during this exercise are:
-
-            // Gather user input for the pet characteristic search term
-            // Loop through the animals array and identify "dogs"
-            // Search each dog's pet description for a term match
-            // Display the dogs that have a term match
-
-
-            string dogCharacteristic = "";
-            bool noMatchDog = true;
+            // Store the search terms in an array and sort the terms alphabetically
+            string[] dogCharacteristics = [];
+            string[] seachingIcons = {". ", ".. ", "... "};
+            bool noMatchDog = true;    
+            readResult = "";
             do
             {
-                Console.WriteLine($"\nEnter one desired dog characteristic to search for.");
+                // Users need to provide search terms separated by commas
+                Console.WriteLine($"\nEnter desired dog characteristics to search for separated by commas.");
                 readResult = Console.ReadLine();
-                if(readResult != null)
+                if(readResult != null && readResult.Trim() != "")
                 {
-                    dogCharacteristic = readResult.ToLower().Trim();
+                    string[] readResultArray = readResult.ToLower().Trim().Split(",");
+                    Array.Resize(ref dogCharacteristics, readResultArray.Length);
+                    dogCharacteristics = readResultArray;
                 }
 
-            } while (dogCharacteristic == "");
+            } while (dogCharacteristics.Length == 0);
 
+            //Iterate through the search terms to search each dog's description
+            // Search the combined description for a term match
+            // Output each dog's description where there's one or more terms matched
             for (int i = 0; i < maxPets; i++)
             {
                 if (ourAnimals[i, 1].Contains("dog"))
                 {
+                    bool findTerm = false;
                     string dogDescription = ourAnimals[i, 4] + "\n" + ourAnimals[i, 5];
-                    if (dogDescription.Contains(dogCharacteristic))
+                    foreach (string searchedTerm in dogCharacteristics)
+                    {
+
+                        if (searchedTerm != null && searchedTerm.Trim() != "")
+                        {
+                            Console.WriteLine($"searching our dog {ourAnimals[i, 3]} for {searchedTerm}");
+                            for (int k = 0; k < seachingIcons.Length; k++)
+                            {
+                                string baseSearch = "Searching";
+                                if (k == 0)
+                                {
+                                    Console.Write($"{baseSearch}{seachingIcons[k]}");
+                                }
+                                else
+                                {
+                                    Console.Write($"{seachingIcons[k]}");
+                                }
+                                Thread.Sleep(1000);
+                                Console.SetCursorPosition(baseSearch.Length, Console.CursorTop);
+                            }
+                            Console.SetCursorPosition(0, Console.CursorTop);
+
+                            if (dogDescription.Contains(searchedTerm.Trim()))
+                            {
+                                Console.Write($"Our dog {ourAnimals[i, 3]} is a {searchedTerm} match!\n");
+                                findTerm = true;
+                            }
+                            else
+                            {
+                                //clear searching line
+                                Console.SetCursorPosition(0, Console.CursorTop);
+                                Console.Write(Enumerable.Repeat(' ', Console.BufferWidth).ToArray());
+                                Console.SetCursorPosition(0, Console.CursorTop);
+                            }
+                        }
+                    }
+                    if (findTerm)
                     {
                         noMatchDog = false;
-                        Console.WriteLine($"\nOur dog {ourAnimals[i, 3]} is a match!");
-                        Console.WriteLine(dogDescription);
+                        Console.WriteLine($"\n{dogDescription}\n");
                     }
                 }
 
             }
+            // If no dogs were a match for any of the users provided search terms, output a no dogs matched message.
             if (noMatchDog)
             {
-                Console.WriteLine("None of our dogs are a match found for: " + dogCharacteristic);
+                Console.WriteLine("None of our dogs are a match found for: ");
             }
 
             Console.WriteLine("Press the Enter key to continue.");
