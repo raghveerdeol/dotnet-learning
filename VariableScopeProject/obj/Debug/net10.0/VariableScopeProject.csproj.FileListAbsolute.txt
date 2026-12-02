@@ -1,0 +1,15 @@
+/home/kratos/c#/dotnet-learning/VariableScopeProject/obj/Debug/net10.0/VariableScopeProject.GeneratedMSBuildEditorConfig.editorconfig
+/home/kratos/c#/dotnet-learning/VariableScopeProject/obj/Debug/net10.0/VariableScopeProject.AssemblyInfoInputs.cache
+/home/kratos/c#/dotnet-learning/VariableScopeProject/obj/Debug/net10.0/VariableScopeProject.AssemblyInfo.cs
+/home/kratos/c#/dotnet-learning/VariableScopeProject/obj/Debug/net10.0/VariableScopeProject.csproj.CoreCompileInputs.cache
+/home/kratos/c#/dotnet-learning/VariableScopeProject/obj/Debug/net10.0/VariableScopeProject.sourcelink.json
+/home/kratos/c#/dotnet-learning/VariableScopeProject/bin/Debug/net10.0/VariableScopeProject
+/home/kratos/c#/dotnet-learning/VariableScopeProject/bin/Debug/net10.0/VariableScopeProject.deps.json
+/home/kratos/c#/dotnet-learning/VariableScopeProject/bin/Debug/net10.0/VariableScopeProject.runtimeconfig.json
+/home/kratos/c#/dotnet-learning/VariableScopeProject/bin/Debug/net10.0/VariableScopeProject.dll
+/home/kratos/c#/dotnet-learning/VariableScopeProject/bin/Debug/net10.0/VariableScopeProject.pdb
+/home/kratos/c#/dotnet-learning/VariableScopeProject/obj/Debug/net10.0/VariableScopeProject.dll
+/home/kratos/c#/dotnet-learning/VariableScopeProject/obj/Debug/net10.0/refint/VariableScopeProject.dll
+/home/kratos/c#/dotnet-learning/VariableScopeProject/obj/Debug/net10.0/VariableScopeProject.pdb
+/home/kratos/c#/dotnet-learning/VariableScopeProject/obj/Debug/net10.0/VariableScopeProject.genruntimeconfig.cache
+/home/kratos/c#/dotnet-learning/VariableScopeProject/obj/Debug/net10.0/ref/VariableScopeProject.dll
