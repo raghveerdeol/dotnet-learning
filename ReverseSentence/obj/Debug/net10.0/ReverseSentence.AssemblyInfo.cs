@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ReverseSentence")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d0d9075214cb50082e0106c74966d7dcb375ee43")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+368f50b813451255183b194412fccd9c3f4415ff")]
 [assembly: System.Reflection.AssemblyProductAttribute("ReverseSentence")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ReverseSentence")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
