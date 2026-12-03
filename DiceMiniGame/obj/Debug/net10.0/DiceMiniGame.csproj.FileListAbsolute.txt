@@ -1,0 +1,15 @@
+/home/kratos/c#/dotnet-learning/DiceMiniGame/obj/Debug/net10.0/DiceMiniGame.GeneratedMSBuildEditorConfig.editorconfig
+/home/kratos/c#/dotnet-learning/DiceMiniGame/obj/Debug/net10.0/DiceMiniGame.AssemblyInfoInputs.cache
+/home/kratos/c#/dotnet-learning/DiceMiniGame/obj/Debug/net10.0/DiceMiniGame.AssemblyInfo.cs
+/home/kratos/c#/dotnet-learning/DiceMiniGame/obj/Debug/net10.0/DiceMiniGame.csproj.CoreCompileInputs.cache
+/home/kratos/c#/dotnet-learning/DiceMiniGame/obj/Debug/net10.0/DiceMiniGame.sourcelink.json
+/home/kratos/c#/dotnet-learning/DiceMiniGame/bin/Debug/net10.0/DiceMiniGame
+/home/kratos/c#/dotnet-learning/DiceMiniGame/bin/Debug/net10.0/DiceMiniGame.deps.json
+/home/kratos/c#/dotnet-learning/DiceMiniGame/bin/Debug/net10.0/DiceMiniGame.runtimeconfig.json
+/home/kratos/c#/dotnet-learning/DiceMiniGame/bin/Debug/net10.0/DiceMiniGame.dll
+/home/kratos/c#/dotnet-learning/DiceMiniGame/bin/Debug/net10.0/DiceMiniGame.pdb
+/home/kratos/c#/dotnet-learning/DiceMiniGame/obj/Debug/net10.0/DiceMiniGame.dll
+/home/kratos/c#/dotnet-learning/DiceMiniGame/obj/Debug/net10.0/refint/DiceMiniGame.dll
+/home/kratos/c#/dotnet-learning/DiceMiniGame/obj/Debug/net10.0/DiceMiniGame.pdb
+/home/kratos/c#/dotnet-learning/DiceMiniGame/obj/Debug/net10.0/DiceMiniGame.genruntimeconfig.cache
+/home/kratos/c#/dotnet-learning/DiceMiniGame/obj/Debug/net10.0/ref/DiceMiniGame.dll
