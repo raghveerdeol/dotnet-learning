@@ -1,0 +1,15 @@
+/home/kratos/c#/dotnet-learning/ReverseSentence/bin/Debug/net10.0/ReverseSentence
+/home/kratos/c#/dotnet-learning/ReverseSentence/bin/Debug/net10.0/ReverseSentence.deps.json
+/home/kratos/c#/dotnet-learning/ReverseSentence/bin/Debug/net10.0/ReverseSentence.runtimeconfig.json
+/home/kratos/c#/dotnet-learning/ReverseSentence/bin/Debug/net10.0/ReverseSentence.dll
+/home/kratos/c#/dotnet-learning/ReverseSentence/bin/Debug/net10.0/ReverseSentence.pdb
+/home/kratos/c#/dotnet-learning/ReverseSentence/obj/Debug/net10.0/ReverseSentence.GeneratedMSBuildEditorConfig.editorconfig
+/home/kratos/c#/dotnet-learning/ReverseSentence/obj/Debug/net10.0/ReverseSentence.AssemblyInfoInputs.cache
+/home/kratos/c#/dotnet-learning/ReverseSentence/obj/Debug/net10.0/ReverseSentence.AssemblyInfo.cs
+/home/kratos/c#/dotnet-learning/ReverseSentence/obj/Debug/net10.0/ReverseSentence.csproj.CoreCompileInputs.cache
+/home/kratos/c#/dotnet-learning/ReverseSentence/obj/Debug/net10.0/ReverseSentence.sourcelink.json
+/home/kratos/c#/dotnet-learning/ReverseSentence/obj/Debug/net10.0/ReverseSentence.dll
+/home/kratos/c#/dotnet-learning/ReverseSentence/obj/Debug/net10.0/refint/ReverseSentence.dll
+/home/kratos/c#/dotnet-learning/ReverseSentence/obj/Debug/net10.0/ReverseSentence.pdb
+/home/kratos/c#/dotnet-learning/ReverseSentence/obj/Debug/net10.0/ReverseSentence.genruntimeconfig.cache
+/home/kratos/c#/dotnet-learning/ReverseSentence/obj/Debug/net10.0/ref/ReverseSentence.dll
