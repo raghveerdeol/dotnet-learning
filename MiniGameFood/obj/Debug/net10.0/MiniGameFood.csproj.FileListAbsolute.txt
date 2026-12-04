@@ -1,0 +1,15 @@
+/home/kratos/c#/dotnet-learning/MiniGameFood/bin/Debug/net10.0/MiniGameFood
+/home/kratos/c#/dotnet-learning/MiniGameFood/bin/Debug/net10.0/MiniGameFood.deps.json
+/home/kratos/c#/dotnet-learning/MiniGameFood/bin/Debug/net10.0/MiniGameFood.runtimeconfig.json
+/home/kratos/c#/dotnet-learning/MiniGameFood/bin/Debug/net10.0/MiniGameFood.dll
+/home/kratos/c#/dotnet-learning/MiniGameFood/bin/Debug/net10.0/MiniGameFood.pdb
+/home/kratos/c#/dotnet-learning/MiniGameFood/obj/Debug/net10.0/MiniGameFood.GeneratedMSBuildEditorConfig.editorconfig
+/home/kratos/c#/dotnet-learning/MiniGameFood/obj/Debug/net10.0/MiniGameFood.AssemblyInfoInputs.cache
+/home/kratos/c#/dotnet-learning/MiniGameFood/obj/Debug/net10.0/MiniGameFood.AssemblyInfo.cs
+/home/kratos/c#/dotnet-learning/MiniGameFood/obj/Debug/net10.0/MiniGameFood.csproj.CoreCompileInputs.cache
+/home/kratos/c#/dotnet-learning/MiniGameFood/obj/Debug/net10.0/MiniGameFood.sourcelink.json
+/home/kratos/c#/dotnet-learning/MiniGameFood/obj/Debug/net10.0/MiniGameFood.dll
+/home/kratos/c#/dotnet-learning/MiniGameFood/obj/Debug/net10.0/refint/MiniGameFood.dll
+/home/kratos/c#/dotnet-learning/MiniGameFood/obj/Debug/net10.0/MiniGameFood.pdb
+/home/kratos/c#/dotnet-learning/MiniGameFood/obj/Debug/net10.0/MiniGameFood.genruntimeconfig.cache
+/home/kratos/c#/dotnet-learning/MiniGameFood/obj/Debug/net10.0/ref/MiniGameFood.dll
