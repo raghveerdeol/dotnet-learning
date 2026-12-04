@@ -32,7 +32,12 @@ while (!shouldExit)
     }
     else
     {
-        Move(true);
+        int playerSpeed = ChangeSpeed(player);
+        if(player == "(X_X)")
+        {
+            FreezePlayer();
+        }
+        Move(true, playerSpeed);
     }
 }
 
@@ -75,7 +80,7 @@ void FreezePlayer()
 }
 
 // Reads directional input from the Console and moves the player
-void Move(bool nonDirectionalKey = false) 
+void Move(bool nonDirectionalKey = false, int speed = 1) 
 {
     int lastX = playerX;
     int lastY = playerY;
@@ -89,10 +94,10 @@ void Move(bool nonDirectionalKey = false)
             playerY++; 
             break;
 		case ConsoleKey.LeftArrow:  
-            playerX--; 
+            playerX -= speed; 
             break;
 		case ConsoleKey.RightArrow: 
-            playerX++; 
+            playerX += speed; 
             break;
 		case ConsoleKey.Escape:     
             shouldExit = true; 
@@ -144,5 +149,10 @@ void EndGame()
 
 bool ConsumedFood(int playerX, int playerY, int foodX, int foodY)
 {
-    return playerX == foodX && playerY == foodY ? true : false;
+    return (playerX >= foodX && playerX <= foodX + 4) && playerY == foodY ? true : false;
+}
+
+int ChangeSpeed(string player)
+{
+    return player == "(^-^)" ? 4 : 1;
 }

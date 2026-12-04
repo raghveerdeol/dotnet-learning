@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MiniGameFood")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7148c4231a4bc755d8547a657c9a71be4d167b50")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9fdeae11687dd9c8c81171bc074c3557b446f2bc")]
 [assembly: System.Reflection.AssemblyProductAttribute("MiniGameFood")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MiniGameFood")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
