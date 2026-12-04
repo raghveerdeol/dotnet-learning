@@ -27,16 +27,16 @@ while (!shouldExit)
 {
     if (TerminalResized())
     {
-        Console.Clear();
-        Console.CursorVisible = true;
-        Console.WriteLine("Console was resized. Program exiting.");
+
         shouldExit = true;
     }
     else
     {
-        Move();
+        Move(true);
     }
 }
+
+EndGame();
 
 // Returns true if the Terminal was resized 
 bool TerminalResized() 
@@ -75,7 +75,7 @@ void FreezePlayer()
 }
 
 // Reads directional input from the Console and moves the player
-void Move() 
+void Move(bool nonDirectionalKey = false) 
 {
     int lastX = playerX;
     int lastY = playerY;
@@ -96,6 +96,12 @@ void Move()
             break;
 		case ConsoleKey.Escape:     
             shouldExit = true; 
+            break;
+        default:
+            if (nonDirectionalKey)
+            {
+                shouldExit = true;
+            }
             break;
     }
 
@@ -122,4 +128,11 @@ void InitializeGame()
     ShowFood();
     Console.SetCursorPosition(0, 0);
     Console.Write(player);
+}
+
+void EndGame()
+{
+    Console.Clear();
+    Console.WriteLine("Console was resized. Program exiting.");
+    Console.CursorVisible = true;
 }
