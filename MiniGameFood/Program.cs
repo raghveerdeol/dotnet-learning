@@ -119,6 +119,11 @@ void Move(bool nonDirectionalKey = false)
     // Draw the player at the new location
     Console.SetCursorPosition(playerX, playerY);
     Console.Write(player);
+    if (ConsumedFood(playerX, playerY, foodX, foodY))
+    {
+        ChangePlayer();
+        ShowFood();
+    }
 }
 
 // Clears the console, displays the food and player
@@ -135,4 +140,9 @@ void EndGame()
     Console.Clear();
     Console.WriteLine("Console was resized. Program exiting.");
     Console.CursorVisible = true;
+}
+
+bool ConsumedFood(int playerX, int playerY, int foodX, int foodY)
+{
+    return playerX == foodX && playerY == foodY ? true : false;
 }
