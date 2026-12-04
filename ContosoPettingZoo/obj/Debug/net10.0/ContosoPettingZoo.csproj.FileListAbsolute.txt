@@ -1,0 +1,15 @@
+/home/kratos/c#/dotnet-learning/ContosoPettingZoo/bin/Debug/net10.0/ContosoPettingZoo
+/home/kratos/c#/dotnet-learning/ContosoPettingZoo/bin/Debug/net10.0/ContosoPettingZoo.deps.json
+/home/kratos/c#/dotnet-learning/ContosoPettingZoo/bin/Debug/net10.0/ContosoPettingZoo.runtimeconfig.json
+/home/kratos/c#/dotnet-learning/ContosoPettingZoo/bin/Debug/net10.0/ContosoPettingZoo.dll
+/home/kratos/c#/dotnet-learning/ContosoPettingZoo/bin/Debug/net10.0/ContosoPettingZoo.pdb
+/home/kratos/c#/dotnet-learning/ContosoPettingZoo/obj/Debug/net10.0/ContosoPettingZoo.GeneratedMSBuildEditorConfig.editorconfig
+/home/kratos/c#/dotnet-learning/ContosoPettingZoo/obj/Debug/net10.0/ContosoPettingZoo.AssemblyInfoInputs.cache
+/home/kratos/c#/dotnet-learning/ContosoPettingZoo/obj/Debug/net10.0/ContosoPettingZoo.AssemblyInfo.cs
+/home/kratos/c#/dotnet-learning/ContosoPettingZoo/obj/Debug/net10.0/ContosoPettingZoo.csproj.CoreCompileInputs.cache
+/home/kratos/c#/dotnet-learning/ContosoPettingZoo/obj/Debug/net10.0/ContosoPettingZoo.sourcelink.json
+/home/kratos/c#/dotnet-learning/ContosoPettingZoo/obj/Debug/net10.0/ContosoPettingZoo.dll
+/home/kratos/c#/dotnet-learning/ContosoPettingZoo/obj/Debug/net10.0/refint/ContosoPettingZoo.dll
+/home/kratos/c#/dotnet-learning/ContosoPettingZoo/obj/Debug/net10.0/ContosoPettingZoo.pdb
+/home/kratos/c#/dotnet-learning/ContosoPettingZoo/obj/Debug/net10.0/ContosoPettingZoo.genruntimeconfig.cache
+/home/kratos/c#/dotnet-learning/ContosoPettingZoo/obj/Debug/net10.0/ref/ContosoPettingZoo.dll
